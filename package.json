@@ -2,7 +2,7 @@
   "name": "notebook",
   "version": "0.1.0",
   "private": true,
-  "homepage": "https://www.taskninja.live",
+  "homepage": "https://alishamin.github.io/task-ninja/",
   "dependencies": {
     "@reduxjs/toolkit": "^1.9.2",
     "@testing-library/jest-dom": "^5.16.5",
