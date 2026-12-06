@@ -1,17 +1,17 @@
 {
   "files": {
-    "main.css": "/static/css/main.56beb0e7.css",
-    "main.js": "/static/js/main.60f5c779.js",
-    "static/js/787.1b59fad2.chunk.js": "/static/js/787.1b59fad2.chunk.js",
-    "static/media/todo-icon.png": "/static/media/todo-icon.78241926cc50ea6014e9.png",
-    "static/media/task-logo.png": "/static/media/task-logo.c1584aaa8b28d964ae98.png",
-    "index.html": "/index.html",
-    "main.56beb0e7.css.map": "/static/css/main.56beb0e7.css.map",
-    "main.60f5c779.js.map": "/static/js/main.60f5c779.js.map",
-    "787.1b59fad2.chunk.js.map": "/static/js/787.1b59fad2.chunk.js.map"
+    "main.css": "/task-ninja/static/css/main.56beb0e7.css",
+    "main.js": "/task-ninja/static/js/main.7b9996c7.js",
+    "static/js/787.1b59fad2.chunk.js": "/task-ninja/static/js/787.1b59fad2.chunk.js",
+    "static/media/todo-icon.png": "/task-ninja/static/media/todo-icon.78241926cc50ea6014e9.png",
+    "static/media/task-logo.png": "/task-ninja/static/media/task-logo.c1584aaa8b28d964ae98.png",
+    "index.html": "/task-ninja/index.html",
+    "main.56beb0e7.css.map": "/task-ninja/static/css/main.56beb0e7.css.map",
+    "main.7b9996c7.js.map": "/task-ninja/static/js/main.7b9996c7.js.map",
+    "787.1b59fad2.chunk.js.map": "/task-ninja/static/js/787.1b59fad2.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.56beb0e7.css",
-    "static/js/main.60f5c779.js"
+    "static/js/main.7b9996c7.js"
   ]
 }
